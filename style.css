@@ -173,3 +173,8 @@ html.ui-mini body:not(.home) .ui-bar { opacity: 0; pointer-events: none; visibil
 /* ---------- 2026-12-11 : sombre, calme, élégant ---------- */
 :root{--clair:#b8cfa9;--trait:rgba(200,220,210,.1);--trait-fort:rgba(200,220,210,.25)}
 button{border-radius:999px}
+
+/* ---------- 2026-12-11 : affichage en jeu allégé ---------- */
+#hud .hud-box{background:rgba(10,12,16,.55)!important;border-color:transparent!important;box-shadow:none!important;border-radius:12px}
+#hud .hud-tc{transform:scale(.78);transform-origin:center top;opacity:.85}
+#h-map{transform:scale(.78);transform-origin:right top;opacity:.85}
