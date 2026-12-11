@@ -57,7 +57,7 @@ export class Menu {
     const nu = nextUnlock();
     this.root.classList.add('home');
     this.root.innerHTML = `${CONTOURS}<div class="home-col">
-      <div><p class="kicker">Vtt de descente</p><h1>Ligne de Pente</h1></div>
+      <div><p class="kicker">Vtt de descente</p><h1><small class="genre" style="display:block;font-size:max(14px,.32em);letter-spacing:.04em;line-height:1.6">VTT de descente</small>Ligne de Pente</h1></div>
       <p class="lede">Choisis une piste, tiens ta trajectoire, va au bout de la descente.</p>
       <nav class="home-actions"><button class="btn primary" data-a="setup">Jouer</button><button class="btn" data-a="shop">Garage</button><button class="btn" data-a="settings">Réglages</button><button class="btn" data-a="help">Commandes</button></nav>
       <p class="stats-line">Réputation ${Math.floor(save.rep)} · À dépenser ${Math.floor(save.cash)} · Descentes ${save.stats.runs}</p>

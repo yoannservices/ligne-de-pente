@@ -1,4 +1,4 @@
-# Ligne de Pente
+# VTT de descente – Ligne de Pente
 
 Ancien nom : Downhill Riders.
 
@@ -6,13 +6,13 @@ VTT de descente freestyle façon Descenders : pistes générées à partir d'une
 
 ## Lancer
 
-Aucune installation, aucun build : servir le dossier `web/` et ouvrir `loisirs/ligne-de-pente/`.
+Aucune installation, aucun build : servir le dossier `web/` et ouvrir `loisirs/vtt-ligne-de-pente/`.
 
 ```bash
 npx --yes http-server . -p 5180 -c-1 -o
 ```
 
-puis http://localhost:5180/loisirs/ligne-de-pente/
+puis http://localhost:5180/loisirs/vtt-ligne-de-pente/
 
 ## Commandes (clavier AZERTY, mêmes touches que Trottinette Freestyle)
 
@@ -73,3 +73,7 @@ Résumé de ce que fait le code, tenu à jour à chaque modification : le lire s
 ## Crédits des modèles 3D
 
 Véhicules réels sous licence CC-BY (Sketchfab) : auteurs et licences dans `assets/models/CREDITS.md`.
+
+
+## Interface (2026-12-11)
+Thème sombre et calme (bloc daté à la fin de la feuille de style).
